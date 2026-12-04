@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Books and a graduation cap</title>
+  <desc id="desc">An illustration of a stack of books with a graduation cap on top beside a laptop showing a progress chart.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="500" cy="84" r="40" fill="#183858"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <rect x="96" y="238" width="170" height="26" rx="6" fill="#183858"/>
+  <rect x="108" y="212" width="150" height="26" rx="6" fill="#2d83d7"/>
+  <rect x="100" y="186" width="160" height="26" rx="6" fill="#202f43"/>
+  <rect x="150" y="192" width="60" height="6" rx="3" fill="#8bc5ff"/>
+  <rect x="158" y="218" width="48" height="6" rx="3" fill="#9bcfff"/>
+  <path d="M100 162l82-30 82 30-82 30z" fill="#0f1826"/>
+  <path d="M182 196c-26 0-40-8-40-8v20c0 8 18 16 40 16s40-8 40-16v-20s-14 8-40 8z" fill="#183858"/>
+  <path d="M258 164v34" fill="none" stroke="#8bc5ff" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="258" cy="204" r="6" fill="#55aaff"/>
+  <rect x="318" y="118" width="220" height="150" rx="10" fill="#080d14"/>
+  <rect x="330" y="130" width="196" height="126" rx="6" fill="#0f1826"/>
+  <rect x="346" y="210" width="26" height="32" rx="4" fill="#2f4660"/>
+  <rect x="384" y="192" width="26" height="50" rx="4" fill="#39506e"/>
+  <rect x="422" y="174" width="26" height="68" rx="4" fill="#2d83d7"/>
+  <rect x="460" y="150" width="26" height="92" rx="4" fill="#55aaff"/>
+  <rect x="346" y="146" width="96" height="9" rx="4.5" fill="#8bc5ff"/>
+  <path d="M296 268h264l-18 26H314z" fill="#202f43"/>
+</svg>

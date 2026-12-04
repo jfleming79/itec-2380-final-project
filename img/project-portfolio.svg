@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">A responsive portfolio website</title>
+  <desc id="desc">An illustration of a browser window showing a portfolio layout next to a smaller phone screen with the same design.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="92" cy="86" r="40" fill="#183858"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <rect x="90" y="60" width="330" height="240" rx="12" fill="#080d14"/>
+  <rect x="102" y="72" width="306" height="216" rx="7" fill="#0f1826"/>
+  <circle cx="118" cy="88" r="4" fill="#1687f8"/>
+  <circle cx="132" cy="88" r="4" fill="#57adff"/>
+  <circle cx="146" cy="88" r="4" fill="#9bcfff"/>
+  <rect x="118" y="106" width="86" height="10" rx="5" fill="#55aaff"/>
+  <rect x="262" y="106" width="30" height="8" rx="4" fill="#2f4660"/>
+  <rect x="300" y="106" width="30" height="8" rx="4" fill="#2f4660"/>
+  <rect x="338" y="106" width="30" height="8" rx="4" fill="#2f4660"/>
+  <rect x="118" y="138" width="150" height="12" rx="6" fill="#8bc5ff"/>
+  <rect x="118" y="160" width="120" height="8" rx="4" fill="#2f4660"/>
+  <rect x="118" y="178" width="136" height="8" rx="4" fill="#2f4660"/>
+  <rect x="118" y="202" width="72" height="22" rx="4" fill="#2d83d7"/>
+  <rect x="286" y="138" width="104" height="86" rx="8" fill="#183858"/>
+  <path d="M298 206l26-30 18 18 14-14 22 26z" fill="#55aaff"/>
+  <circle cx="312" cy="158" r="8" fill="#9bcfff"/>
+  <rect x="118" y="244" width="80" height="28" rx="5" fill="#202f43"/>
+  <rect x="206" y="244" width="80" height="28" rx="5" fill="#202f43"/>
+  <rect x="294" y="244" width="80" height="28" rx="5" fill="#202f43"/>
+  <rect x="440" y="140" width="92" height="170" rx="14" fill="#080d14"/>
+  <rect x="448" y="152" width="76" height="146" rx="8" fill="#0f1826"/>
+  <rect x="456" y="164" width="44" height="8" rx="4" fill="#55aaff"/>
+  <rect x="456" y="182" width="60" height="30" rx="5" fill="#183858"/>
+  <rect x="456" y="220" width="60" height="6" rx="3" fill="#2f4660"/>
+  <rect x="456" y="232" width="48" height="6" rx="3" fill="#2f4660"/>
+  <rect x="456" y="250" width="36" height="16" rx="4" fill="#2d83d7"/>
+  <circle cx="486" cy="284" r="7" fill="#2f4660"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">A code editor on a monitor</title>
+  <desc id="desc">An illustration of a desktop monitor displaying colorful lines of code beside a coffee mug.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="500" cy="80" r="42" fill="#183858"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <rect x="110" y="70" width="320" height="210" rx="12" fill="#080d14"/>
+  <rect x="122" y="82" width="296" height="186" rx="7" fill="#0f1826"/>
+  <circle cx="138" cy="96" r="4" fill="#1687f8"/>
+  <circle cx="152" cy="96" r="4" fill="#57adff"/>
+  <circle cx="166" cy="96" r="4" fill="#9bcfff"/>
+  <rect x="140" y="118" width="96" height="8" rx="4" fill="#55aaff"/>
+  <rect x="158" y="136" width="150" height="8" rx="4" fill="#2f4660"/>
+  <rect x="158" y="154" width="118" height="8" rx="4" fill="#8bc5ff"/>
+  <rect x="176" y="172" width="170" height="8" rx="4" fill="#2f4660"/>
+  <rect x="176" y="190" width="132" height="8" rx="4" fill="#2f4660"/>
+  <rect x="158" y="208" width="104" height="8" rx="4" fill="#8bc5ff"/>
+  <rect x="140" y="226" width="80" height="8" rx="4" fill="#55aaff"/>
+  <rect x="340" y="118" width="64" height="40" rx="6" fill="#183858"/>
+  <rect x="340" y="168" width="64" height="40" rx="6" fill="#202f43"/>
+  <rect x="255" y="280" width="30" height="28" fill="#465a72"/>
+  <rect x="210" y="308" width="120" height="12" rx="6" fill="#465a72"/>
+  <path d="M452 258h56v44a28 28 0 0 1-56 0z" fill="#2d83d7"/>
+  <path d="M508 266h14a12 12 0 0 1 0 24h-14z" fill="none" stroke="#2d83d7" stroke-width="7"/>
+  <path d="M466 240c0-8 8-8 8-16m14 16c0-8 8-8 8-16" fill="none" stroke="#8bc5ff" stroke-linecap="round" stroke-width="5"/>
+</svg>

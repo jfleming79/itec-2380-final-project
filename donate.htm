@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A front-end donation form demonstration for Jason Fleming's portfolio.">
+  <title>Donate | Jason Fleming</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="donate.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Jason Fleming's portfolio home">JF<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.htm">Resume</a></li>
+          <li><a href="coursework.htm">Coursework</a></li>
+          <li><a href="projects.htm">Projects</a></li>
+          <li><a href="interests.htm">Interests</a></li>
+          <li><a href="donate.htm" aria-current="page">Donate</a></li>
+          <li><a href="contact.htm">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-hero section-wrap">
+      <p class="eyebrow">Portfolio project · Form design</p>
+      <h1>Support the work.</h1>
+      <p class="page-lead">
+        This sample form demonstrates accessible labels and HTML5 validation.
+        It does not process donations or send information anywhere.
+      </p>
+    </header>
+
+    <div class="donation-layout section-wrap">
+      <form class="donation-form" id="donation-form">
+        <fieldset>
+          <legend>Your information</legend>
+          <fieldset class="title-fieldset">
+            <legend>Title / gender</legend>
+            <div class="title-options">
+              <label for="title-mr"><input id="title-mr" name="title" type="radio" value="Mr." required> Mr.</label>
+              <label for="title-ms"><input id="title-ms" name="title" type="radio" value="Ms."> Ms.</label>
+              <label for="title-mx"><input id="title-mx" name="title" type="radio" value="Mx."> Mx.</label>
+              <label for="title-none"><input id="title-none" name="title" type="radio" value="Prefer not to say"> Prefer not to say</label>
+            </div>
+          </fieldset>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="first-name">First name</label>
+              <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
+            </div>
+            <div class="form-field">
+              <label for="last-name">Last name</label>
+              <input id="last-name" name="lastName" type="text" autocomplete="family-name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="donation-date">Date</label>
+              <input id="donation-date" name="donationDate" type="date" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contact details</legend>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="phone-type">Phone type</label>
+              <select id="phone-type" name="phoneType" required>
+                <option value="" selected disabled>Select a phone type</option>
+                <option value="mobile">Mobile</option>
+                <option value="home">Home</option>
+                <option value="work">Work</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9]{7,15}" title="Enter 7 to 15 digits without spaces or punctuation." required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Donation and payment details</legend>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="price">Donation amount (USD)</label>
+              <input id="price" name="price" type="number" min="1" max="10000" step="0.01" inputmode="decimal" required>
+            </div>
+            <div class="form-field">
+              <label for="card-number">Credit card number</label>
+              <input id="card-number" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" pattern="[0-9]{12,19}" title="Enter 12 to 19 digits without spaces." required>
+            </div>
+            <div class="form-field">
+              <label for="security-code">Security code</label>
+              <input id="security-code" name="securityCode" type="password" inputmode="numeric" pattern="[0-9]{3,4}" title="Enter a 3- or 4-digit security code." required>
+            </div>
+          </div>
+          <p class="form-hint">For this class demo, do not enter real payment or personal information.</p>
+        </fieldset>
+
+        <fieldset class="terms-fieldset">
+          <legend>Terms</legend>
+          <label class="terms-control" for="terms">
+            <input id="terms" name="terms" type="checkbox" required>
+            I agree to the terms.
+          </label>
+        </fieldset>
+
+        <button id="preview-donation" type="button">Preview donation</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="donation-note" aria-labelledby="demo-note-title">
+        <p class="section-number">CLASS DEMONSTRATION</p>
+        <h2 id="demo-note-title">No payment is collected.</h2>
+        <p>
+          This page is a front-end portfolio exercise only. It has no payment
+          processor or server connection, and the preview button does not store
+          or transmit the values you enter.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <p class="footer-mark">JF<span>.</span></p>
+      <p>Made with curiosity in Middle Georgia.</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="title desc">
+  <title id="title">A laptop and a growing plant</title>
+  <desc id="desc">A friendly illustration of a laptop showing a simple portfolio page beside a leafy plant.</desc>
+  <rect x="38" y="33" width="524" height="414" rx="26" fill="#171f2b"/>
+  <circle cx="457" cy="111" r="48" fill="#183858"/>
+  <path d="M57 359c84-36 148-18 226 2 86 22 168 4 259-26v74H57z" fill="#202d3b"/>
+  <rect x="116" y="119" width="314" height="222" rx="13" fill="#080d14"/>
+  <rect x="128" y="132" width="290" height="193" rx="7" fill="#e7f2ff"/>
+  <path d="M128 139a7 7 0 0 1 7-7h276a7 7 0 0 1 7 7v22H128z" fill="#c9e3ff"/>
+  <circle cx="143" cy="145" r="3" fill="#1687f8"/>
+  <circle cx="155" cy="145" r="3" fill="#57adff"/>
+  <circle cx="167" cy="145" r="3" fill="#9bcfff"/>
+  <rect x="151" y="184" width="89" height="7" rx="3.5" fill="#1687f8"/>
+  <rect x="151" y="201" width="168" height="14" rx="4" fill="#182a40"/>
+  <rect x="151" y="222" width="145" height="14" rx="4" fill="#182a40"/>
+  <rect x="151" y="252" width="208" height="5" rx="2.5" fill="#aabbd0"/>
+  <rect x="151" y="264" width="179" height="5" rx="2.5" fill="#aabbd0"/>
+  <rect x="151" y="286" width="74" height="21" rx="4" fill="#1687f8"/>
+  <path d="M90 341h366l-29 24H119z" fill="#465a72"/>
+  <path d="M240 345h67l-7 7h-53z" fill="#8198b1"/>
+  <path d="M479 344c1-42 4-74 21-102" fill="none" stroke="#55aaff" stroke-linecap="round" stroke-width="7"/>
+  <path d="M498 260c-2-25 11-48 33-53 5 24-7 44-33 53z" fill="#1687f8"/>
+  <path d="M494 277c-22-20-48-20-62-2 14 20 39 25 62 2z" fill="#55aaff"/>
+  <path d="M501 239c1-23 17-40 37-41 1 21-12 37-37 41z" fill="#a8d5ff"/>
+  <path d="M459 345h57l-7 38h-43z" fill="#236bb2"/>
+  <path d="M457 345h61l-5 9h-55z" fill="#2d83d7"/>
+</svg>

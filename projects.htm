@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Web development projects Jason Fleming built in ITEC 2380, including this portfolio site, a JavaScript slideshow, and an accessible donation form.">
+  <title>Projects | Jason Fleming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Jason Fleming's portfolio home">JF<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.htm">Resume</a></li>
+          <li><a href="coursework.htm">Coursework</a></li>
+          <li><a href="projects.htm" aria-current="page">Projects</a></li>
+          <li><a href="interests.htm">Interests</a></li>
+          <li><a href="donate.htm">Donate</a></li>
+          <li><a href="contact.htm">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-hero section-wrap">
+      <p class="eyebrow">Built by hand, no frameworks</p>
+      <h1>Projects</h1>
+      <p class="page-lead">
+        Everything here was written by hand with semantic HTML, a single external
+        stylesheet, and vanilla JavaScript — the way this course teaches it.
+      </p>
+    </header>
+
+    <div class="projects-grid section-wrap">
+      <article class="project-tile" aria-labelledby="proj-site-title">
+        <img src="img/project-portfolio.svg" alt="Illustration of a browser window showing a portfolio layout beside a phone displaying the same responsive design">
+        <div class="project-tile-body">
+          <p class="project-label">RESPONSIVE SITE</p>
+          <h2 id="proj-site-title">This portfolio website</h2>
+          <p>
+            A multi-page personal site with consistent navigation and branding,
+            flexbox and grid column layouts, and media queries so every page adapts
+            from wide desktop screens down to phones.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML5</li>
+            <li>CSS Flexbox</li>
+            <li>CSS Grid</li>
+            <li>Media queries</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-tile" aria-labelledby="proj-slideshow-title">
+        <img src="img/project-slideshow.svg" alt="Illustration of an image carousel with previous and next arrows, slide dots, and a play button">
+        <div class="project-tile-body">
+          <p class="project-label">VANILLA JAVASCRIPT</p>
+          <h2 id="proj-slideshow-title">Accessible slideshow</h2>
+          <p>
+            The slideshow on my <a class="inline-link" href="interests.htm">Interests page</a>
+            supports buttons, dot navigation, keyboard arrows, and autoplay that
+            pauses on hover or focus and respects reduced-motion preferences.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>JavaScript</li>
+            <li>ARIA</li>
+            <li>Keyboard support</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-tile" aria-labelledby="proj-form-title">
+        <img src="img/project-form.svg" alt="Illustration of a web form with labeled input fields, a checkbox, and a submit button beside a large checkmark badge">
+        <div class="project-tile-body">
+          <p class="project-label">FORM DESIGN</p>
+          <h2 id="proj-form-title">Donation form demo</h2>
+          <p>
+            The <a class="inline-link" href="donate.htm">donation page</a> demonstrates
+            accessible labels, fieldsets and legends, HTML5 validation patterns,
+            and JavaScript-driven status messages — with no real data collected.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML forms</li>
+            <li>Validation</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <section class="process-strip" aria-labelledby="process-title">
+      <div class="section-wrap">
+        <p class="section-number">HOW EACH PROJECT COMES TOGETHER</p>
+        <h2 id="process-title">My build process.</h2>
+        <ol class="process-list">
+          <li><strong>Plan.</strong> Sketch the layout and decide what the page needs to accomplish.</li>
+          <li><strong>Structure.</strong> Write semantic HTML first — header, nav, main, and footer.</li>
+          <li><strong>Style.</strong> Layer on CSS from one external stylesheet, mobile layouts included.</li>
+          <li><strong>Enhance.</strong> Add JavaScript only where it improves the experience.</li>
+          <li><strong>Verify.</strong> Check the pages with the
+            <a class="inline-link" href="https://validator.w3.org/">W3C validator</a> and the
+            <a class="inline-link" href="https://wave.webaim.org/">WAVE accessibility tool</a>.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <p class="footer-mark">JF<span>.</span></p>
+      <p>Made with curiosity in Middle Georgia.</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

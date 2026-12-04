@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jason Fleming's interests in technology, outdoor activities, and spending time with family and friends.">
+  <title>Interests | Jason Fleming</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slideshow.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Jason Fleming's portfolio home">JF<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.htm">Resume</a></li>
+          <li><a href="coursework.htm">Coursework</a></li>
+          <li><a href="projects.htm">Projects</a></li>
+          <li><a href="interests.htm" aria-current="page">Interests</a></li>
+          <li><a href="donate.htm">Donate</a></li>
+          <li><a href="contact.htm">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-hero section-wrap">
+      <p class="eyebrow">Life beyond the screen</p>
+      <h1>Interests</h1>
+      <p class="page-lead">
+        I enjoy a mix of learning, getting outside, and spending quality time with
+        the people who matter to me.
+      </p>
+    </header>
+
+    <section class="slideshow-wrap section-wrap" aria-labelledby="slideshow-title">
+      <h2 id="slideshow-title" class="visually-hidden">Interest highlights slideshow</h2>
+      <div class="slideshow" id="interests-slideshow" role="group" aria-roledescription="carousel" aria-label="Interest highlights" tabindex="0">
+        <div class="slides">
+          <figure class="slide is-active" aria-roledescription="slide">
+            <img src="img/slide-technology.svg" alt="Illustration of a desktop monitor displaying colorful lines of code beside a coffee mug">
+            <figcaption>Technology &amp; projects — always building something new.</figcaption>
+          </figure>
+          <figure class="slide" aria-roledescription="slide" hidden>
+            <img src="img/slide-outdoors.svg" alt="Illustration of a mountain landscape with pine trees, a winding trail, and a bright sun">
+            <figcaption>Outdoor activities — trading the screen for the trail.</figcaption>
+          </figure>
+          <figure class="slide" aria-roledescription="slide" hidden>
+            <img src="img/slide-family.svg" alt="Illustration of three people sitting together around a glowing campfire under a starry night sky">
+            <figcaption>Family &amp; friends — the time that matters most.</figcaption>
+          </figure>
+        </div>
+        <div class="slideshow-controls">
+          <button class="slide-prev" type="button" aria-label="Previous slide">‹ Prev</button>
+          <div class="slide-dots" role="group" aria-label="Choose a slide">
+            <button class="slide-dot is-active" type="button" aria-pressed="true" aria-label="Show slide 1: Technology and projects"></button>
+            <button class="slide-dot" type="button" aria-pressed="false" aria-label="Show slide 2: Outdoor activities"></button>
+            <button class="slide-dot" type="button" aria-pressed="false" aria-label="Show slide 3: Family and friends"></button>
+          </div>
+          <button class="slide-next" type="button" aria-label="Next slide">Next ›</button>
+          <button class="slide-playpause" type="button" aria-label="Pause the slideshow">❚❚ Pause</button>
+        </div>
+        <p class="slide-counter" role="status" aria-live="polite">Slide 1 of 3</p>
+      </div>
+    </section>
+
+    <div class="interests-grid section-wrap">
+      <section class="interest-card" aria-labelledby="technology-title">
+        <p class="section-number">01 — KEEP LEARNING</p>
+        <h2 id="technology-title">Technology &amp; projects</h2>
+        <p>
+          Exploring new technology and building personal projects lets me stay
+          curious, practice new skills, and keep growing as a developer.
+        </p>
+      </section>
+
+      <section class="interest-card" aria-labelledby="outdoors-title">
+        <p class="section-number">02 — GET OUTSIDE</p>
+        <h2 id="outdoors-title">Outdoor activities</h2>
+        <p>
+          I enjoy making time for outdoor activities and a change of pace away
+          from a screen.
+        </p>
+      </section>
+
+      <section class="interest-card" aria-labelledby="people-title">
+        <p class="section-number">03 — MAKE TIME</p>
+        <h2 id="people-title">Family &amp; friends</h2>
+        <p>
+          Spending time with family and friends is an important way I relax,
+          reconnect, and enjoy time outside of work and school.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <p class="footer-mark">JF<span>.</span></p>
+      <p>Made with curiosity in Middle Georgia.</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

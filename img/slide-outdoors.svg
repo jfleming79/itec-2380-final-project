@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Mountains and trees under the sun</title>
+  <desc id="desc">An illustration of a mountain landscape with pine trees, a winding trail, and a bright sun.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="470" cy="92" r="46" fill="#8bc5ff"/>
+  <circle cx="470" cy="92" r="60" fill="none" stroke="#183858" stroke-width="6"/>
+  <path d="M60 300 180 120l120 180z" fill="#202d3b"/>
+  <path d="M180 120l34 51-20 15 26 39-28 20 48 55h-120z" fill="#2a3b50"/>
+  <path d="M157 155l23-35 23 35-12 9 12 18-23 12-23-12 12-18z" fill="#e7f2ff"/>
+  <path d="M250 300 390 95l140 205z" fill="#26344a"/>
+  <path d="M390 95l38 56-22 16 30 44-30 22 54 67H390z" fill="#31425c"/>
+  <path d="M362 136l28-41 28 41-14 10 14 20-28 14-28-14 14-20z" fill="#e7f2ff"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <path d="M96 352c60-14 112-8 170 4" fill="none" stroke="#55aaff" stroke-dasharray="2 14" stroke-linecap="round" stroke-width="6"/>
+  <path d="M120 280l26-44 26 44zm4 26l22-38 22 38z" fill="#1687f8"/>
+  <rect x="141" y="306" width="10" height="22" fill="#465a72"/>
+  <path d="M478 266l30-50 30 50zm5 30l25-44 25 44z" fill="#2d83d7"/>
+  <rect x="502" y="296" width="12" height="26" fill="#465a72"/>
+  <path d="M60 110c10-18 34-20 46-8 16-14 42-6 44 14H60z" fill="#202f43"/>
+  <path d="M250 70c8-14 27-16 37-6 13-11 33-5 35 11h-72z" fill="#202f43"/>
+</svg>

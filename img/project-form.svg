@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">An accessible web form</title>
+  <desc id="desc">An illustration of a web form with labeled input fields, a checkbox, and a submit button beside a large checkmark badge.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="98" cy="90" r="40" fill="#183858"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <rect x="150" y="56" width="260" height="280" rx="12" fill="#080d14"/>
+  <rect x="162" y="68" width="236" height="256" rx="7" fill="#0f1826"/>
+  <rect x="178" y="88" width="120" height="10" rx="5" fill="#55aaff"/>
+  <rect x="178" y="112" width="60" height="7" rx="3.5" fill="#2f4660"/>
+  <rect x="178" y="126" width="204" height="26" rx="5" fill="#183858"/>
+  <rect x="178" y="166" width="60" height="7" rx="3.5" fill="#2f4660"/>
+  <rect x="178" y="180" width="204" height="26" rx="5" fill="#183858"/>
+  <rect x="178" y="220" width="60" height="7" rx="3.5" fill="#2f4660"/>
+  <rect x="178" y="234" width="130" height="26" rx="5" fill="#183858"/>
+  <rect x="178" y="276" width="16" height="16" rx="3" fill="#2d83d7"/>
+  <path d="M181 284l5 5 8-9" fill="none" stroke="#edf4ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <rect x="204" y="279" width="96" height="9" rx="4.5" fill="#2f4660"/>
+  <rect x="306" y="296" width="76" height="22" rx="4" fill="#2d83d7"/>
+  <circle cx="456" cy="196" r="46" fill="#183858"/>
+  <circle cx="456" cy="196" r="34" fill="#2d83d7"/>
+  <path d="M440 196l12 12 22-24" fill="none" stroke="#edf4ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+</svg>

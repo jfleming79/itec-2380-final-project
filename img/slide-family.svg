@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Friends gathered around a campfire</title>
+  <desc id="desc">An illustration of three people sitting together around a glowing campfire under a starry night sky.</desc>
+  <rect x="0" y="0" width="600" height="400" rx="20" fill="#171f2b"/>
+  <circle cx="486" cy="78" r="36" fill="#e7f2ff"/>
+  <circle cx="472" cy="70" r="30" fill="#171f2b"/>
+  <circle cx="92" cy="66" r="4" fill="#8bc5ff"/>
+  <circle cx="160" cy="104" r="3" fill="#55aaff"/>
+  <circle cx="246" cy="60" r="3" fill="#a8d5ff"/>
+  <circle cx="330" cy="96" r="4" fill="#8bc5ff"/>
+  <circle cx="398" cy="52" r="3" fill="#55aaff"/>
+  <circle cx="540" cy="150" r="3" fill="#a8d5ff"/>
+  <path d="M0 330c90-30 160-14 240 4 90 20 180 2 280-24v70H0z" fill="#202d3b"/>
+  <path d="M300 218c-20 16-30 34-30 52a30 30 0 0 0 60 0c0-18-10-36-30-52z" fill="#1687f8"/>
+  <path d="M300 244c-10 10-15 20-15 29a15 15 0 0 0 30 0c0-9-5-19-15-29z" fill="#a8d5ff"/>
+  <path d="M262 312l76-20m-76 0l76 20" stroke="#465a72" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="170" cy="252" r="22" fill="#2d83d7"/>
+  <path d="M136 322c0-26 15-44 34-44s34 18 34 44z" fill="#2d83d7"/>
+  <circle cx="430" cy="252" r="22" fill="#55aaff"/>
+  <path d="M396 322c0-26 15-44 34-44s34 18 34 44z" fill="#55aaff"/>
+  <circle cx="300" cy="150" r="20" fill="#8bc5ff"/>
+  <path d="M269 212c0-24 14-40 31-40s31 16 31 40z" fill="#8bc5ff"/>
+  <path d="M110 330h88m204 0h88" stroke="#31425c" stroke-linecap="round" stroke-width="10"/>
+</svg>
